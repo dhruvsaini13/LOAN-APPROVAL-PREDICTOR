@@ -45,9 +45,8 @@ A binary classification project that predicts whether a loan application will be
 This dataset is relatively small (615 rows), so accuracy is naturally lower than a dataset like mushroom classification with a cleaner separation. This is expected and not a modeling flaw — it reflects the real-world noisiness of loan approval decisions, which often factor in information not captured in this dataset (e.g. internal risk policies).
 
 ## 🚀 How to Run
-1. Open `Loan_Approval_Predictor.ipynb` in Google Colab
-2. Upload your `kaggle.json` API key when prompted
-3. Run all cells sequentially
+1. pip install requirements.txt
+2. streamlit run app.py
 
 ## 📷 Visualizations Included
 - Loan approval status distribution
